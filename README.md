@@ -46,6 +46,14 @@ A configurable multi-agent workflow engine and logistics pilot featuring **5 bot
 
 <br>
 
+<a href="https://github.com/keshavsharma804/kafka-food-delivery">
+  <img src="assets/plates/kafka-delivery.svg" width="100%" alt="Real-Time Food Delivery Tracker — Apache Kafka microservices">
+</a>
+
+A real-time, event-driven microservices system built with **Apache Kafka**, **FastAPI**, and **Docker Compose** simulating Zomato/Uber Eats-style order lifecycles, live GPS tracking, auth, analytics, Kafdrop topic monitoring, and GitHub Actions CI/CD. **Apache Kafka, FastAPI, Docker, Kafdrop, GitHub Actions.** <a href="https://github.com/keshavsharma804/kafka-food-delivery">Code</a>
+
+<br>
+
 ---
 
 ### Experience snapshot
