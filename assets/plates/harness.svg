@@ -1,38 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" fill="none">
   <defs>
     <style>
-      @keyframes flowDash { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
-      @keyframes blink { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
-      .loop-flow { stroke-dasharray: 6 6; animation: flowDash 1s linear infinite; }
-      .rec { animation: blink 1.6s ease-in-out infinite; }
+      @keyframes pulseBar { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes liveBlink { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .bar1 { animation: pulseBar 2.8s ease-in-out infinite; }
+      .bar2 { animation: pulseBar 2.8s 0.4s ease-in-out infinite; }
+      .bar3 { animation: pulseBar 2.8s 0.8s ease-in-out infinite; }
+      .bar4 { animation: pulseBar 2.8s 1.2s ease-in-out infinite; }
+      .ldot { animation: liveBlink 1.8s ease-in-out infinite; }
     </style>
   </defs>
-  <rect width="1200" height="280" rx="14" fill="#0b1014" />
-  <rect x="1" y="1" width="1198" height="278" rx="13" stroke="#22303c" />
-  <!-- Top header bar -->
-  <circle class="rec" cx="56" cy="54" r="4" fill="#58a6ff" />
-  <text x="70" y="58" fill="#58a6ff" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4">CONTROLLED RUNTIME · TRACEABLE</text>
-  <text x="1144" y="58" text-anchor="end" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">PostgreSQL · Redis · Next.js 16 · MCP</text>
-  <text x="56" y="114" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2">HarnessLens</text>
-  <text x="56" y="148" fill="#8b949e" font-family="ui-monospace, monospace" font-size="13">Separates model reasoning from tools, state &amp; permissions.</text>
-  <!-- Animated 3-stage loop -->
-  <rect x="590" y="96" width="142" height="72" rx="10" fill="#121a21" stroke="#304252" />
-  <text x="661" y="128" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, monospace" font-size="14" font-weight="700">Plan</text>
-  <text x="661" y="149" text-anchor="middle" fill="#7d8a97" font-family="ui-monospace, monospace" font-size="10">JSONB snapshot</text>
-  <path class="loop-flow" d="M732 132 H788" stroke="#58a6ff" stroke-width="2" />
-  <rect x="788" y="96" width="142" height="72" rx="10" fill="#121a21" stroke="#58a6ff" stroke-opacity="0.65" />
-  <text x="859" y="128" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, monospace" font-size="14" font-weight="700">Execute</text>
-  <text x="859" y="149" text-anchor="middle" fill="#7d8a97" font-family="ui-monospace, monospace" font-size="10">Sandboxed MCP</text>
-  <path class="loop-flow" d="M930 132 H986" stroke="#58a6ff" stroke-width="2" />
-  <rect x="986" y="96" width="142" height="72" rx="10" fill="#121a21" stroke="#3fb950" stroke-opacity="0.65" />
-  <text x="1057" y="128" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, monospace" font-size="14" font-weight="700">Verify</text>
-  <text x="1057" y="149" text-anchor="middle" fill="#7d8a97" font-family="ui-monospace, monospace" font-size="10">Replayable trace</text>
-  <!-- Metrics strip -->
-  <line x1="56" y1="204" x2="1144" y2="204" stroke="#212c36" />
-  <text x="56" y="236" fill="#e6edf3" font-family="ui-monospace, monospace" font-size="20" font-weight="700">43 / 43</text>
-  <text x="56" y="254" fill="#6e7681" font-family="ui-monospace, monospace" font-size="10">tests passing</text>
-  <text x="230" y="236" fill="#58a6ff" font-family="ui-monospace, monospace" font-size="20" font-weight="700">Alembic</text>
-  <text x="230" y="254" fill="#6e7681" font-family="ui-monospace, monospace" font-size="10">pgvector migrations</text>
-  <text x="420" y="236" fill="#3fb950" font-family="ui-monospace, monospace" font-size="20" font-weight="700">Async Redis</text>
-  <text x="420" y="254" fill="#6e7681" font-family="ui-monospace, monospace" font-size="10">transient cache</text>
+  <rect width="1200" height="280" rx="14" fill="#0d1117" />
+  <rect x="1" y="1" width="1198" height="278" rx="13" stroke="#242c36" />
+  <!-- Left summary -->
+  <circle class="ldot" cx="56" cy="58" r="4.5" fill="#58a6ff" />
+  <text x="70" y="62" fill="#58a6ff" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.2">AGENT OBSERVABILITY TRACE</text>
+  <text x="56" y="114" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="36" font-weight="700" letter-spacing="-1">HarnessLens</text>
+  <text x="56" y="146" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5">Runtime isolating model reasoning</text>
+  <text x="56" y="166" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5">from tools, state &amp; permissions.</text>
+  <text x="56" y="218" fill="#e6edf3" font-family="ui-monospace, monospace" font-size="20" font-weight="700">43/43</text>
+  <text x="132" y="217" fill="#6e7681" font-family="ui-monospace, monospace" font-size="11">backend tests · Postgres + Redis</text>
+  <!-- Right: Waterfall Trace Viewer -->
+  <rect x="440" y="34" width="708" height="212" rx="12" fill="#11161d" stroke="#25303d" />
+  <text x="464" y="62" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10.5">TRACE · session_8f2a · replayable</text>
+  <text x="1124" y="62" text-anchor="end" fill="#3fb950" font-family="ui-monospace, monospace" font-size="10.5">STATUS: VERIFIED</text>
+  <line x1="440" y1="76" x2="1148" y2="76" stroke="#202a35" />
+  <!-- Trace rows -->
+  <text x="464" y="106" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="11.5">worker.snapshot</text>
+  <rect x="640" y="96" width="440" height="12" rx="3" fill="#182029" />
+  <rect class="bar1" x="640" y="96" width="90" height="12" rx="3" fill="#58a6ff" />
+  <text x="1124" y="106" text-anchor="end" fill="#6e7681" font-family="ui-monospace, monospace" font-size="10.5">18ms</text>
+
+  <text x="464" y="140" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="11.5">redis.cache.read</text>
+  <rect x="640" y="130" width="440" height="12" rx="3" fill="#182029" />
+  <rect class="bar2" x="720" y="130" width="62" height="12" rx="3" fill="#56b6c2" />
+  <text x="1124" y="140" text-anchor="end" fill="#6e7681" font-family="ui-monospace, monospace" font-size="10.5">6ms</text>
+
+  <text x="464" y="174" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="11.5">mcp.tool.execute</text>
+  <rect x="640" y="164" width="440" height="12" rx="3" fill="#182029" />
+  <rect class="bar3" x="772" y="164" width="210" height="12" rx="3" fill="#d29922" />
+  <text x="1124" y="174" text-anchor="end" fill="#6e7681" font-family="ui-monospace, monospace" font-size="10.5">142ms</text>
+
+  <text x="464" y="208" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="11.5">verify.gate.pass</text>
+  <rect x="640" y="198" width="440" height="12" rx="3" fill="#182029" />
+  <rect class="bar4" x="974" y="198" width="106" height="12" rx="3" fill="#3fb950" />
+  <text x="1124" y="208" text-anchor="end" fill="#3fb950" font-family="ui-monospace, monospace" font-size="10.5">34ms</text>
 </svg>

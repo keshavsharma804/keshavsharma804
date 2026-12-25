@@ -15,7 +15,7 @@
 ### Flagship projects
 
 <a href="https://github.com/keshavsharma804/DocuMind">
-  <img src="assets/plates/documind.svg?v=2" width="100%" alt="DocuMind — Information-to-documentation workspace">
+  <img src="assets/plates/documind.svg?v=3" width="100%" alt="DocuMind — Information-to-documentation workspace">
 </a>
 
 An intelligent information-to-documentation workspace that turns **18+ source types** (PDF, DOCX, PPTX, CSV/XLSX, OCR images, YouTube transcripts, webpages, OpenAPI, SQL, Docker files) into structured, evidence-grounded deliverables with outline approval, conflict detection, and Markdown/DOCX/PDF export. **FastAPI, Next.js, PostgreSQL, pgvector, Redis, Celery, Gemini.** <a href="https://github.com/keshavsharma804/DocuMind">Code</a>
@@ -23,7 +23,7 @@ An intelligent information-to-documentation workspace that turns **18+ source ty
 <br>
 
 <a href="https://context-red.vercel.app/">
-  <img src="assets/plates/context.svg?v=2" width="100%" alt="Context — Personal AI life operating system">
+  <img src="assets/plates/context.svg?v=3" width="100%" alt="Context — Personal AI life operating system">
 </a>
 
 A personal AI life workspace unifying files, Gmail, calendar, finances, job search, journal, habits, and a zero-knowledge **AES-GCM encrypted vault** in one searchable hub with cited RAG answers and a circadian Today command center. **FastAPI, React, Supabase, PostgreSQL, Groq / Gemini.** <a href="https://context-red.vercel.app/">Live</a> · <a href="https://github.com/keshavsharma804/Context">Code</a>
@@ -31,7 +31,7 @@ A personal AI life workspace unifying files, Gmail, calendar, finances, job sear
 <br>
 
 <a href="https://github.com/keshavsharma804/HarnessLens">
-  <img src="assets/plates/harness.svg?v=2" width="100%" alt="HarnessLens — Controlled AI agent runtime">
+  <img src="assets/plates/harness.svg?v=3" width="100%" alt="HarnessLens — Controlled AI agent runtime">
 </a>
 
 A controlled agent runtime separating model reasoning from tools, state, persistence, and permissions—with Alembic + pgvector migrations, async Redis cache, JSONB worker snapshots, replayable traces, and **43/43 passing backend tests**. **Python, FastAPI, PostgreSQL, Redis, Next.js 16, MCP.** <a href="https://github.com/keshavsharma804/HarnessLens">Code</a>
@@ -39,7 +39,7 @@ A controlled agent runtime separating model reasoning from tools, state, persist
 <br>
 
 <a href="https://github.com/keshavsharma804/Agent-Flow">
-  <img src="assets/plates/agentflow.svg?v=2" width="100%" alt="AgentFlow — Multi-agent workflow engine">
+  <img src="assets/plates/agentflow.svg?v=3" width="100%" alt="AgentFlow — Multi-agent workflow engine">
 </a>
 
 A configurable multi-agent workflow engine and logistics pilot featuring **5 bot templates**, local Tesseract OCR, guarded field updates, human-in-the-loop approvals, Gmail/Drive connectors, Playwright E2E coverage, and offline Hinglish evaluations. **Python, FastAPI, React, PostgreSQL, Docker, Playwright.** <a href="https://github.com/keshavsharma804/Agent-Flow">Code</a>
