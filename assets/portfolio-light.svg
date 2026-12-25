@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" fill="none">
-  <rect width="1200" height="76" rx="12" fill="#101211" />
-  <text x="36" y="45" fill="#d9ff45" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.3">Open portfolio · keshavsharma804.github.io/Portfolio</text>
-  <text x="530" y="44" fill="#a8ada7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Case studies, experience deck &amp; CV</text>
-  <text x="1128" y="46" fill="#d9ff45" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" fill="none">
+  <defs>
+    <style>
+      @keyframes liveDot { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .live { animation: liveDot 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="1200" height="72" rx="12" fill="#f6f8fa" />
+  <rect x="1" y="1" width="1198" height="70" rx="11" stroke="#d0d7de" />
+  <circle class="live" cx="34" cy="36" r="5" fill="#1a7f37" />
+  <text x="54" y="32" fill="#1f2328" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">See everything I&apos;ve built, live</text>
+  <text x="54" y="51" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Case studies, experience deck &amp; latest CV</text>
+  <text x="1130" y="40" text-anchor="end" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="600">keshavsharma804.github.io/Portfolio</text>
+  <text x="1156" y="41" fill="#1a7f37" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">→</text>
 </svg>

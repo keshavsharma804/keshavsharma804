@@ -1,18 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" fill="none">
-  <rect width="1200" height="220" rx="14" fill="#231c2e" />
-  <rect x="1" y="1" width="1198" height="218" rx="13" stroke="#ffffff" stroke-opacity="0.1" />
-  <text x="48" y="70" fill="#d9ff45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.8">02 · PERSONAL AI LIFE OPERATING SYSTEM</text>
-  <text x="48" y="128" fill="#fbfaf6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.6">Context</text>
-  <text x="48" y="168" fill="#cbbad9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17">15+ unified modules — RAG Ask, Today, Money, Jobs, People, Habits &amp; Vault.</text>
-  <!-- Right pill stack -->
-  <rect x="780" y="38" width="370" height="40" rx="20" fill="#f7f1fc" />
-  <circle cx="808" cy="58" r="5" fill="#7c5cff" />
-  <text x="826" y="63" fill="#18121f" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Files · Gmail · Calendar · Quick Capture</text>
-  <rect x="780" y="90" width="370" height="40" rx="20" fill="#f7f1fc" />
-  <circle cx="808" cy="110" r="5" fill="#7c5cff" />
-  <text x="826" y="115" fill="#18121f" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Money · Jobs · People · Journal · Habits</text>
-  <rect x="780" y="142" width="370" height="40" rx="20" fill="#e9dcf5" stroke="#7c5cff" stroke-opacity="0.4" />
-  <circle cx="808" cy="162" r="5" fill="#7c5cff" />
-  <text x="826" y="167" fill="#18121f" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">AES-GCM Zero-Knowledge Vault</text>
-  <text x="1126" y="167" text-anchor="end" fill="#5e43a8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Cited</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <style>
+      @keyframes pulsePoly { 0%, 100% { fill-opacity: 0.14; } 50% { fill-opacity: 0.3; } }
+      @keyframes nodeGlow { 0%, 100% { r: 4; } 50% { r: 6; } }
+      .poly-pulse { animation: pulsePoly 3.2s ease-in-out infinite; }
+      .node-a { animation: nodeGlow 2.4s ease-in-out infinite; }
+      .node-b { animation: nodeGlow 2.4s 0.8s ease-in-out infinite; }
+      .node-c { animation: nodeGlow 2.4s 1.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <!-- Calm warm cream engineering-paper plate (matching reference middle card tone) -->
+  <rect width="1200" height="320" rx="14" fill="#f6f3ec" />
+  <rect x="1" y="1" width="1198" height="318" rx="13" stroke="#dfd8ca" />
+  <path d="M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200M0 280H1200M80 0V320M160 0V320M240 0V320M320 0V320M400 0V320M480 0V320M560 0V320M640 0V320M720 0V320M800 0V320M880 0V320M960 0V320M1040 0V320M1120 0V320" stroke="#e4dfd2" stroke-width="1" />
+  <!-- Left title & copy -->
+  <circle cx="62" cy="64" r="18" fill="#fbeae3" stroke="#d96b43" stroke-opacity="0.4" />
+  <path d="M62 53L64.5 60.5L72 63L64.5 65.5L62 73L59.5 65.5L52 63L59.5 60.5Z" fill="#d96b43" />
+  <text x="92" y="75" fill="#1e1c18" font-family="ui-sans-serif, system-ui, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.2">Context</text>
+  <text x="48" y="114" fill="#5c564b" font-family="ui-monospace, monospace" font-size="13">Personal AI life workspace unifying files, Gmail,</text>
+  <text x="48" y="134" fill="#5c564b" font-family="ui-monospace, monospace" font-size="13">calendar, money, jobs, habits &amp; encrypted vault.</text>
+  <!-- Bottom bar strip -->
+  <text x="48" y="196" fill="#2c2822" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="600">Unified personal modules</text>
+  <rect x="48" y="210" width="160" height="24" rx="3" fill="#d96b43" />
+  <text x="60" y="226" fill="#ffffff" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">AI Ask · RAG</text>
+  <rect x="212" y="210" width="128" height="24" rx="3" fill="#2e312f" />
+  <text x="224" y="226" fill="#f6f3ec" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">Today · Jobs</text>
+  <rect x="344" y="210" width="132" height="24" rx="3" fill="#57606a" />
+  <text x="356" y="226" fill="#f6f3ec" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">Money · People</text>
+  <rect x="480" y="210" width="122" height="24" rx="3" fill="#d9d2c3" />
+  <text x="492" y="226" fill="#2c2822" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">AES-GCM Vault</text>
+  <text x="48" y="276" fill="#1e1c18" font-family="ui-monospace, monospace" font-size="18" font-weight="700">15+</text>
+  <text x="48" y="294" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">personal views</text>
+  <text x="190" y="276" fill="#1e1c18" font-family="ui-monospace, monospace" font-size="18" font-weight="700">AES-GCM</text>
+  <text x="190" y="294" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">client vault</text>
+  <text x="350" y="276" fill="#1e1c18" font-family="ui-monospace, monospace" font-size="18" font-weight="700">Email OTP</text>
+  <text x="350" y="294" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">Supabase auth</text>
+  <!-- Right animated radar/hexagon chart -->
+  <g transform="translate(910, 160)">
+    <polygon points="0,-104 90,-52 90,52 0,104 -90,52 -90,-52" fill="none" stroke="#c7bfb0" stroke-width="1" />
+    <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" fill="none" stroke="#d4cdbe" stroke-width="1" />
+    <polygon class="poly-pulse" points="0,-90 74,-34 66,46 0,80 -72,38 -62,-44" fill="#d96b43" stroke="#d96b43" stroke-width="2" />
+    <circle class="node-a" cx="0" cy="-90" r="4" fill="#d96b43" />
+    <circle class="node-b" cx="74" cy="-34" r="4" fill="#d96b43" />
+    <circle class="node-c" cx="-72" cy="38" r="4" fill="#d96b43" />
+    <text y="6" text-anchor="middle" fill="#1e1c18" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700">Live</text>
+    <text y="-114" text-anchor="middle" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">AI Ask</text>
+    <text x="108" y="-44" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">Today</text>
+    <text x="108" y="54" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">Money</text>
+    <text y="122" text-anchor="middle" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">Vault</text>
+    <text x="-106" y="54" text-anchor="end" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">Jobs</text>
+    <text x="-106" y="-44" text-anchor="end" fill="#6f695d" font-family="ui-monospace, monospace" font-size="10">People</text>
+  </g>
 </svg>
