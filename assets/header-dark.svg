@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" fill="none">
+  <rect width="1200" height="280" rx="16" fill="#101211" />
+  <rect x="1" y="1" width="1198" height="278" rx="15" stroke="#ffffff" stroke-opacity="0.12" />
+  <!-- Subtle editorial grid -->
+  <path d="M0 70H1200M0 140H1200M0 210H1200M200 0V280M400 0V280M600 0V280M800 0V280M1000 0V280" stroke="#ffffff" stroke-opacity="0.045" />
+  <!-- Acid lime accent spark -->
+  <path d="M1110 42C1112.5 58 1120 65.5 1136 68C1120 70.5 1112.5 78 1110 94C1107.5 78 1100 70.5 1084 68C1100 65.5 1107.5 58 1110 42Z" fill="#d9ff45" />
+  <!-- Eyebrow -->
+  <text x="64" y="84" fill="#d9ff45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.2">AI ENGINEER · CHANDIGARH / MOHALI, INDIA</text>
+  <!-- Name -->
+  <text x="64" y="158" fill="#fbfaf6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.5">Keshav Sharma<tspan fill="#d9ff45">.</tspan></text>
+  <!-- Subtitle -->
+  <text x="64" y="210" fill="#a8ada7" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="400">Building LLM agents, hybrid RAG systems, and the full-stack products around them.</text>
+  <!-- Stack pills -->
+  <text x="64" y="248" fill="#777b76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.1">PYTHON · FASTAPI · REACT · NEXT.JS · PGVECTOR · LANGGRAPH · VLLM · DOCKER</text>
+</svg>

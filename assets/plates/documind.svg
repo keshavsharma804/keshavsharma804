@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" fill="none">
+  <rect width="1200" height="220" rx="14" fill="#121b2c" />
+  <rect x="1" y="1" width="1198" height="218" rx="13" stroke="#ffffff" stroke-opacity="0.1" />
+  <path d="M0 55H1200M0 110H1200M0 165H1200M240 0V220M480 0V220M720 0V220M960 0V220" stroke="#ffffff" stroke-opacity="0.04" />
+  <text x="48" y="70" fill="#d9ff45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.8">01 · INFORMATION-TO-DOCUMENTATION WORKSPACE</text>
+  <text x="48" y="128" fill="#fbfaf6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.6">DocuMind</text>
+  <text x="48" y="168" fill="#9eb0cc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17">From scattered PDFs, videos, sheets &amp; URLs to reliable, evolving knowledge.</text>
+  <!-- Right architecture diagram -->
+  <rect x="760" y="50" width="120" height="120" rx="10" fill="#1a2740" stroke="#4d658a" stroke-opacity="0.6" />
+  <text x="820" y="88" text-anchor="middle" fill="#dce6f7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">18+ Formats</text>
+  <text x="820" y="112" text-anchor="middle" fill="#8ea3c4" font-family="ui-monospace, monospace" font-size="10">PDF · XLSX</text>
+  <text x="820" y="129" text-anchor="middle" fill="#8ea3c4" font-family="ui-monospace, monospace" font-size="10">OCR · YT</text>
+  <text x="820" y="146" text-anchor="middle" fill="#8ea3c4" font-family="ui-monospace, monospace" font-size="10">OpenAPI</text>
+  <path d="M880 110H924" stroke="#d9ff45" stroke-width="2" />
+  <rect x="924" y="64" width="110" height="92" rx="10" fill="#1f2f1e" stroke="#d9ff45" stroke-opacity="0.8" />
+  <text x="979" y="102" text-anchor="middle" fill="#d9ff45" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Hybrid RAG</text>
+  <text x="979" y="122" text-anchor="middle" fill="#c9debc" font-family="ui-monospace, monospace" font-size="10">pgvector</text>
+  <text x="979" y="139" text-anchor="middle" fill="#c9debc" font-family="ui-monospace, monospace" font-size="10">Provenance</text>
+  <path d="M1034 110H1064" stroke="#d9ff45" stroke-width="2" />
+  <rect x="1064" y="74" width="90" height="72" rx="10" fill="#1a2740" stroke="#4d658a" stroke-opacity="0.6" />
+  <text x="1109" y="106" text-anchor="middle" fill="#fbfaf6" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Export</text>
+  <text x="1109" y="126" text-anchor="middle" fill="#8ea3c4" font-family="ui-monospace, monospace" font-size="10">MD·DOCX·PDF</text>
+</svg>
